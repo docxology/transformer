@@ -2,8 +2,12 @@
 
 The source is the ordered Markdown, renderer configuration, LaTeX
 preamble, and bibliography in this directory. It is a technical account
-of the local model and a synthetic CPU experiment. See the
+of the local model and a synthetic CPU experiment. Read the
+[recorded results](03_results.md) for the measured values and the
 [analysis guide](../guides/analysis.md) for the meaning of each check.
+
+The probe below generates the attention heatmap before the renderer builds
+the PDF and HTML. The heatmap lives in the generated `output/figures/` tree.
 
 ## Generate the evidence and render
 
