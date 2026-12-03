@@ -2,7 +2,11 @@
 
 Run commands from the repository root. The CPU workflow below uses Python
 3.12 and uv, with the official PyTorch CPU package index. The
-[requirements file](../../requirements.txt) records minimum versions.
+[requirements file](../../requirements.txt) records minimum package versions.
+The explicit `--python 3.12` selects the CPU workflow's interpreter. The
+[checkout pin](../../.python-version) selects Python 3.15 when uv takes its
+default from the repository. For measured results, use the
+[pinned manuscript environment](../manuscript/README.md#generate-the-evidence-and-render).
 
 ```bash
 uv venv --python 3.12 .venv
