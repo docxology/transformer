@@ -25,15 +25,17 @@ pass because inference mode does not record gradients.
 ## Reproduce the causal probe
 
 ```bash
-MPLBACKEND=Agg OMP_NUM_THREADS=1 python -m examples.manuscript_probe --output-dir output
+probe_output="$(mktemp -d)"
+MPLBACKEND=Agg OMP_NUM_THREADS=1 python -m examples.manuscript_probe --output-dir "$probe_output"
 ```
 
 The fixed-seed probe measures future attention mass and row-sum error,
 replaces only the final three input tokens, and compares logits for the
 original and modified sequence. It also compares a small grid's formula
-and enumerator. Its JSON is `output/data/causal_probe.json` and its heatmap is
-`output/figures/causal_attention.png`.
+and enumerator. It puts `data/causal_probe.json` and
+`figures/causal_attention.png` under `probe_output`.
 
 The [results](../manuscript/03_results.md) give the values for the documented
-CPU run. Use the tolerance checks in the probe when repeating it across
-PyTorch versions and platforms.
+CPU run. Use the [pinned manuscript environment](../manuscript/README.md#generate-the-evidence-and-render)
+to reproduce those measurements. Use the tolerance checks in the probe when
+repeating it across PyTorch versions and platforms.
