@@ -7,7 +7,8 @@ runs. The [maintained documentation](../README.md) describes current usage.
 - [Former documentation tree](legacy/DOCUMENTATION_INDEX.md), including its
   [API](legacy/api/visualization.md), [guides](legacy/guides/README.md),
   [theory](legacy/theory/README.md), and [practical recipes](legacy/praxis/PRACTICAL_RECIPES.md).
-- [Original architecture diagram](legacy/assets/architecture-overview.svg).
+- [Original architecture diagram](legacy/assets/architecture-overview.svg). See its
+  [archive asset notes](legacy/assets/README.md) for provenance and current documentation.
 - [Former root quick start](QUICK_START.md) and
   [documentation verification report](DOCUMENTATION_VERIFICATION_REPORT.md).
 - [Subway-map implementation report](SUBWAY_MAP_IMPROVEMENTS_COMPLETE.md)
