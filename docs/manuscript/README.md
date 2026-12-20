@@ -29,14 +29,24 @@ git clone "$transformer_source" "$template_checkout/projects/working/transformer
 cd "$template_checkout/projects/working/transformer"
 git checkout --detach "$transformer_commit"
 uv venv --python 3.12 .venv
-uv pip install --python .venv/bin/python --index https://download.pytorch.org/whl/cpu \
-  -r requirements.txt 'torch==2.15.0+cpu' 'numpy==2.5.4' 'matplotlib==3.11.2' 'seaborn==0.13.2'
+torch_index=https://download.pytorch.org/whl/cpu
+torch_requirement='torch==2.15.0+cpu'
+if [ "$(uname -s)" = Darwin ]; then
+  torch_index=https://pypi.org/simple
+  torch_requirement='torch==2.15.0'
+fi
+uv pip install --python .venv/bin/python --index "$torch_index" \
+  -r requirements.txt "$torch_requirement" 'numpy==2.5.4' 'matplotlib==3.11.2' 'seaborn==0.13.2'
 MPLBACKEND=Agg OMP_NUM_THREADS=1 .venv/bin/python -m examples.manuscript_probe --output-dir output
 cd "$template_checkout"
 uv sync --locked
 uv run --no-sync python scripts/pipeline/stage_03_render.py --project working/transformer
 uv run --no-sync python scripts/pipeline/stage_04_validate.py --project working/transformer
 ```
+
+The macOS branch uses the PyPI wheel and runs the same probe on the CPU.
+On Apple silicon with Python 3.12.16, it reproduced the tensor shapes and
+all values at the precision shown in [Results](03_results.md).
 
 In the working project, inspect `output/pdf/transformer_combined.pdf`,
 `output/web/index.html`, and the validation and source provenance in
