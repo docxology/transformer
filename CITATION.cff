@@ -9,3 +9,4 @@ authors:
 repository-code: "https://github.com/docxology/transformer"
 abstract: "First-principles transformer implementation in PyTorch built for interpretability rather than speed — traces the residual stream and K/V attention pathways (6 layers x 32 positions = 2.3 million paths) with a visualization suite, preset configs from debug to xlarge, and tests."
 license: MIT
+version: "0.1.0"
