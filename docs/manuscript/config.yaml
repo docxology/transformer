@@ -1,6 +1,7 @@
 paper:
   title: "Tracing Causal Attention in a First-Principles Transformer"
   subtitle: "A synthetic CPU experiment and a separate combinatorial model"
+  version: "0.1.0"
 
 authors:
   - name: "Daniel Ari Friedman"
@@ -23,3 +24,12 @@ render:
     slides: false
     docx: false
     epub: false
+
+files:
+  - 00_abstract.md
+  - 01_introduction.md
+  - 02_methodology.md
+  - 03_results.md
+  - 04_discussion.md
+  - 05_reproducibility.md
+  - 99_references.md
