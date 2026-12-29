@@ -9,7 +9,7 @@ and the [visualization reference](visualization.md) for tensor axes and file out
 
 ## [src.config](../../src/config/__init__.py)
 
-- `__version__ = '0.1.0'`
+- `__version__ = '2026.12.29'`
 
 ### [config_manager](../../src/config/config_manager.py)
 

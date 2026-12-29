@@ -2,7 +2,7 @@
 
 All notable changes to `transformer` are documented here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
-[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+[Calendar Versioning](https://calver.org/).
 
 ## [Unreleased]
 
@@ -14,6 +14,12 @@ All notable changes to `transformer` are documented here. The format follows
   the project metadata. Match the MIT license in CodeMeta.
 - Replace unfinished directory guides, generate the public API index and
   refresh the system report with current links and counts.
+
+## [2026.12.29] (planned)
+
+### Changed
+
+- Adopt calendar versions for development. Keep existing release identifiers.
 
 ## [0.1.0] - 2026-12-26
 
