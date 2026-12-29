@@ -1,14 +1,11 @@
-# AGENTS.md — `transformer/src/utils`
+# Maintaining utilities
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+Keep `DOC_STRUCTURE` in [documentation.py](documentation.py) synchronized
+with maintained pages. Generate the snapshot from the project root with
+`python scripts/generate_complete_documentation.py`. Leave local media
+and timestamped log counts in the JSON file so repeated runs produce the
+same tracked Markdown.
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Run [documentation tests](../../tests/test_documentation.py) after changing
+the manifest or report. Use [feature tests](../../tests/test_features.py)
+for HTML output, run comparisons and trends. Use temporary output paths.

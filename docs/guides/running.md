@@ -26,9 +26,9 @@ Use [TransformerConfig](../../src/transformer/model.py) directly or obtain one
 of the seven [presets](../../src/config/presets.py) through
 `get_preset_config(name)`. Use `debug` for CPU checks and `tiny` or `small` for
 larger examples. Deeper presets grow compute and memory needs. For a custom
-configuration, use a hidden width divisible by the number of heads and
-within the positional encoder's supported dimensions, and keep input sequence
-length within `max_seq_len`.
+configuration, use a hidden width divisible by the number of heads. With
+an odd width, the final positional channel contains an unpaired sine. Keep
+input sequence length within `max_seq_len`.
 
 ```python
 from src.config import get_preset_config, load_config, save_config

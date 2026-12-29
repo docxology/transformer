@@ -1,14 +1,9 @@
-# AGENTS.md — `transformer/src/config`
+# Maintaining configuration
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+Keep preset arguments and serialization aligned with
+[TransformerConfig](../transformer/model.py). The presets contain shared
+instances. Use `dataclasses.replace` for a modified example or fixture.
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Exercise JSON and YAML round trips in [test_config.py](../../tests/test_config.py).
+For shape changes, also construct a model from a validated configuration
+and run [test_model.py](../../tests/test_model.py).

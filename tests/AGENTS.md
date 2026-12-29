@@ -1,14 +1,11 @@
-# AGENTS.md — `transformer/tests`
+# Maintaining the test suite
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+Run tests from the repository root using the [suite guide](README.md).
+Use small real tensors, set dropout to zero for exact comparisons, and
+write generated fixtures under `tmp_path`. Use `MPLBACKEND=Agg` for plots.
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Keep CLI wrappers thin. Exercise their underlying package code here.
+After adding or removing tests, regenerate the
+[system report](../outputs/reports/SYSTEM_REPORT.md) with
+`python scripts/generate_complete_documentation.py` and rerun
+`python -m pytest -q tests/test_documentation.py`.

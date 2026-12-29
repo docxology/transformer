@@ -1,14 +1,11 @@
-# AGENTS.md — `transformer/src`
+# Maintaining the Python packages
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+Keep computation in the [model](transformer/model.py) and its components.
+Analysis and plots consume the captured state. Keep those consumers usable
+without changing the default forward-pass result.
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Package `__all__` lists define the [API index](../docs/api/index.md).
+After changing exports, signatures or summaries, run
+`python scripts/build_api_docs.py` and verify with `--check`. Keep the
+[source parser](api_docs.py) independent of the model and plotting stack.
+Run the relevant [tests](../tests/README.md) from the project root.

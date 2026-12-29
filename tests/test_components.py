@@ -87,6 +87,18 @@ class TestPositionalEncoding:
         # With dropout=0, should be identical
         assert torch.allclose(output1, output2)
     
+    @pytest.mark.parametrize("width", [1, 5, 64, 65])
+    def test_frequency_pairs(self, width):
+        """Each cosine shares its preceding sine frequency, even at odd widths."""
+        encoder = PositionalEncoding(width, max_seq_len=4, dropout=0.0)
+        encoded = encoder(torch.zeros(2, 4, width))
+        positions = torch.arange(4).float().unsqueeze(1)
+        channels = torch.arange(width)
+        angles = positions / (10000.0 ** (2 * (channels // 2) / width))
+        expected = torch.where(channels % 2 == 0, angles.sin(), angles.cos())
+
+        torch.testing.assert_close(encoded, expected.expand(2, -1, -1))
+
     def test_sinusoidal_pattern(self):
         """Test that encoding follows sinusoidal pattern."""
         d_model = 64

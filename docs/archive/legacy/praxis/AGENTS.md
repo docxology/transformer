@@ -1,14 +1,6 @@
-# AGENTS.md — `transformer/doc/praxis`
+# Preserving the practical recipes
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
-
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Keep the [recipe collection](PRACTICAL_RECIPES.md) in its original
+implementation context. Place new runnable examples under
+[examples](../../../../examples/README.md) and link their commands from
+the [maintained guides](../../../guides/README.md).

@@ -1,4 +1,9 @@
-# ISSUE_TEMPLATE
+# Choosing an issue template
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Describe what this folder contains and how to use it, then remove this note.
+- [Bug report](bug_report.md) records reproduction steps and expected behavior.
+- [Documentation issue](documentation.md) identifies a page and the correction it needs.
+- [Feature request](feature_request.md) describes a use case and proposed change.
+- [Question](question.md) gives context and a minimal example.
+
+Include relevant Python and package versions for runtime problems. Remove
+private paths and credentials from logs and screenshots.

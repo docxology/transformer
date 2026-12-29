@@ -1,14 +1,9 @@
-# AGENTS.md — `transformer/outputs/animations`
+# Maintaining animation output
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+Keep [subway_map_validated.gif](subway_map_validated.gif) as the bundled
+example. Direct trial renders to a fresh `--output` path with the
+[subway-map script](../../scripts/generate_subway_map.py).
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Before refreshing the example, verify graph construction and frames with
+[the subway tests](../../tests/test_subway_map.py). Record the preset,
+sequence length, style and rendering settings with any replacement.

@@ -1,14 +1,11 @@
-# AGENTS.md — `transformer/.github`
+# Repository collaboration files
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+[Issue templates](ISSUE_TEMPLATE/README.md) collect reports and requests.
+The [pull request checklist](PULL_REQUEST_TEMPLATE.md) covers changes,
+tests and documentation.
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+[CI](workflows/ci.yml) runs the test suite. The separate
+[manuscript workflow](workflows/manuscript-validation.yml) validates
+sources and checks rendered hashes through the [renderer](checks/render_manuscript.py).
+Keep local [verification instructions](../docs/verification.md) aligned
+with the commands contributors can run.
