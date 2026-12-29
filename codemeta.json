@@ -3,7 +3,7 @@
   "@type": "SoftwareSourceCode",
   "name": "transformer",
   "description": "A small, inspectable PyTorch transformer for learning how causal attention and residual updates work. A forward pass can return the tensors used by the analysis and visualization code alongside vocabulary logits. Examples use synthetic token IDs and initialized model weights.",
-  "version": "0.1.0",
+  "version": "2026.12.29",
   "license": "https://spdx.org/licenses/Apache-2.0",
   "codeRepository": "https://github.com/docxology/transformer",
   "author": [
