@@ -1,4 +1,6 @@
-# api
+# Earlier visualization API
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Describe what this folder contains and how to use it, then remove this note.
+The [archived reference](visualization.md) records the earlier plotting
+and animation calls. For current imports and signatures see the
+[generated API index](../../../api/index.md). Check tensor axes and output
+formats against the [current visualization reference](../../../api/visualization.md).

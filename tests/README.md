@@ -1,29 +1,21 @@
-# tests
+# Tests
 
-Pytest suite for the First-Principles Transformer: 109 tests over 8 modules.
-
-| Module | Tests | Covers |
-|--------|-------|--------|
-| `test_components.py` | 23 | Embedding, positional encoding, attention, feed-forward, normalization, residual connections |
-| `test_model.py` | 13 | Full model forward pass, state tracking, causal masking, generation, gradient flow |
-| `test_config.py` | 12 | Presets, config manager, JSON/YAML save and load |
-| `test_evaluation.py` | 12 | Metrics, benchmarking, model profiling |
-| `test_visualization.py` | 14 | Attention, residual/K-V stream, highway, layer-statistics and animation output |
-| `test_subway_map.py` | 22 | Subway-map graph construction, animation frames, fidelity validation |
-| `test_features.py` | 7 | 3D visualizations, model comparison, color schemes, HTML/comparison reports, trends |
-| `test_documentation.py` | 6 | Documentation manifest, file counting, report generation |
-
-## Running
+Install the [development requirements](../requirements.txt) as described in
+the [quick start](../docs/guides/quickstart.md). From the repository root run
 
 ```bash
-pip install -r requirements.txt
-
-pytest tests/ -q                       # whole suite
-pytest tests/test_model.py -v          # one module
-pytest tests/test_model.py::TestTransformer::test_forward_shape -v
+MPLBACKEND=Agg OMP_NUM_THREADS=1 python -m pytest -q
+python -m pytest -q tests/test_model.py::TestTransformer::test_forward_shape
 ```
 
-Tests compute on real tensors and write figures into pytest `tmp_path` directories; nothing here
-writes into the tracked tree. Shared fixtures live in the modules that use them
-(`small_config`, `small_state`, ...). Testable behavior belongs in `src/`; `scripts/` holds thin
-orchestrators only.
+| Modules | Coverage |
+| --- | --- |
+| [Components](test_components.py) and [model](test_model.py) | Embeddings, attention, residuals, state capture, gradients and generation |
+| [Configuration](test_config.py) and [evaluation](test_evaluation.py) | Presets, JSON and YAML, metrics and benchmarking |
+| [Visualization](test_visualization.py) and [subway map](test_subway_map.py) | Figures, animations, graph structure and frame validation |
+| [Features](test_features.py) | 3D plots, comparisons, color schemes, HTML reports and trends |
+| [Documentation](test_documentation.py) and [metadata](test_metadata.py) | Manifest, generated references, dependency declarations and license |
+
+Use `python -m pytest --collect-only -q` to see the current test cases.
+The [system report](../outputs/reports/SYSTEM_REPORT.md) counts test
+definitions before parametrization.

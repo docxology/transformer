@@ -1,14 +1,9 @@
-# AGENTS.md — `transformer/src/transformer/components`
+# Maintaining transformer components
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+Preserve the residual width through both sublayers. Split attention into
+equal heads and keep the sequence dimension aligned with the mask.
+The positional table is a registered buffer and should move with the module.
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Use [component tests](../../../tests/test_components.py) for shape and
+numerical checks, then [model tests](../../../tests/test_model.py) to verify
+the resulting trace. Disable dropout for deterministic comparisons.

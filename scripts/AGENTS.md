@@ -24,6 +24,8 @@ means new `src/` logic plus a thin call here — not inline code in a script.
   `src.visualization`.
 - `generate_architecture_visualizations.py` — architecture diagrams;
   delegates to `src.visualization.architecture_viz`.
+- `build_api_docs.py` — writes or checks `docs/api/index.md` through
+  `src.api_docs.build_api_docs`. Edit the source and regenerate the index.
 - `generate_complete_documentation.py` — `outputs/reports/` artifacts;
   delegates to `src.utils.documentation.generate_documentation_reports`.
 - `generate_subway_map.py` — CLI wrapper around

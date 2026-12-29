@@ -1,4 +1,6 @@
-# technical
+# Earlier subway-map design
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Describe what this folder contains and how to use it, then remove this note.
+The [architecture note](SUBWAY_MAP_ARCHITECTURE.md) explains the original
+graph and validation rules. The [validation report](../../SUBWAY_MAP_VALIDATION_REPORT.md)
+records a past run. For current GIF parameters and output behavior, consult
+the [visualization reference](../../../api/visualization.md).

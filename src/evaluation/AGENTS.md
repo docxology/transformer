@@ -1,14 +1,9 @@
-# AGENTS.md — `transformer/src/evaluation`
+# Maintaining evaluation
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+Use known logits and targets to test [metrics](metrics.py), including ignored
+targets. For [benchmarks](benchmark.py), keep warm-up iterations outside the
+measurements and state the device and units when reporting results.
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Run `python -m pytest -q tests/test_evaluation.py` from the root. Keep CPU
+fixtures small and check the returned statistics without relying on a
+particular machine's throughput.

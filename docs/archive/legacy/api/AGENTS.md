@@ -1,14 +1,6 @@
-# AGENTS.md — `transformer/doc/api`
+# Preserving the API snapshot
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
-
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Keep [visualization.md](visualization.md) with the [archived guides](../guides/README.md).
+Preserve its historical call signatures. Direct corrections to the
+[maintained API pages](../../../api/README.md), where the generator and
+its freshness check are documented.

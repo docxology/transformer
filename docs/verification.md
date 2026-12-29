@@ -1,16 +1,18 @@
 # Verification — transformer
 
-Run these checks from a clean checkout:
+Run both checks from a clean checkout.
 
 ```bash
-python -m pytest -q
+python scripts/build_api_docs.py --check
+MPLBACKEND=Agg OMP_NUM_THREADS=1 python -m pytest -q
 ```
 
 | Surface | Verified by |
 | --- | --- |
 | Tests | `python -m pytest -q` |
 | Manuscript sources | files listed in `docs/manuscript/config.yaml` exist, are non-empty, and contain no unresolved placeholders |
-| Documentation | `docs/` pages and local links resolve |
+| API | `python scripts/build_api_docs.py --check` compares the [index](api/index.md) with package exports |
+| Documentation | `python -m pytest -q tests/test_documentation.py` checks the manifest, snapshot and report links |
 | Versioning | version `0.1.0` is consistent across metadata files |
 
 ## Expected results
