@@ -1,14 +1,6 @@
-# AGENTS.md — `transformer/doc/theory`
+# Preserving the theory notes
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
-
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Keep the formulas, notation and statistical assumptions in these
+[archived notes](README.md) together. Put changes to current explanations
+in the [theory guide](../../../theory/README.md) and check claims about
+the CPU experiment against the [manuscript](../../../manuscript/README.md).

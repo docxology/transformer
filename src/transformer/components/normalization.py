@@ -33,7 +33,9 @@ class LayerNorm(nn.Module):
             Normalized output [batch, seq_len, d_model]
         """
         mean = x.mean(dim=-1, keepdim=True)
-        std = x.std(dim=-1, keepdim=True)
+        # A single channel has zero variance and no sample degrees of freedom.
+        # Preserve the existing sample standard deviation for wider inputs.
+        std = x.std(dim=-1, keepdim=True, correction=0 if x.shape[-1] == 1 else 1)
         return self.gamma * (x - mean) / (std + self.eps) + self.beta
 
 

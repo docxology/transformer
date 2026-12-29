@@ -1,14 +1,10 @@
-# AGENTS.md — `transformer/examples`
+# Maintaining examples
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+Run the [examples](README.md) as modules from the repository root so
+`src` resolves consistently. Use small synthetic token sequences and
+show what the example writes to [outputs](../outputs/README.md).
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+The [manuscript probe](manuscript_probe.py) has a separate seeded CPU
+workflow. Use a fresh `--output-dir` and follow the
+[manuscript instructions](../docs/manuscript/README.md) when changing
+the evidence or its reported values.

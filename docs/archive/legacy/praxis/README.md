@@ -1,4 +1,6 @@
-# praxis
+# Earlier practical recipes
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Describe what this folder contains and how to use it, then remove this note.
+[Practical recipes](PRACTICAL_RECIPES.md) contains historical training
+and analysis examples. See the [current examples](../../../../examples/README.md)
+for a synthetic training run and the [analysis guide](../../../guides/analysis.md)
+for interpreting captured tensors.

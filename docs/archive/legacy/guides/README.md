@@ -1,4 +1,9 @@
-# guides
+# Former usage guides
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Describe what this folder contains and how to use it, then remove this note.
+The [quick start](quickstart.md), [runner guide](running.md) and
+[implementation notes](IMPLEMENTATION_GUIDE.md) document the earlier setup.
+The same tree contains guides to [analysis](analysis.md),
+[visualization](visualization.md) and [animations](animations.md).
+
+For runnable commands and output paths, start with the
+[maintained guide index](../../../guides/README.md).

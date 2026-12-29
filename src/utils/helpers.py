@@ -40,7 +40,7 @@ def set_seed(seed: int = 42):
 
 def get_device() -> torch.device:
     """
-    Get the best available device (CUDA if available, else CPU).
+    Select CUDA, then MPS, then CPU in order of availability.
     
     Returns:
         torch.device object

@@ -23,7 +23,7 @@ pytest-mpl>=0.17.0      # Visual regression testing
 pyyaml>=6.0.1
 jupyter>=1.0.0
 
-# Advanced features (optional)
+# PCA and GIF output
 scikit-learn>=1.4.0     # PCA for 3D visualizations
 Pillow>=10.2.0          # Image processing
 

@@ -2,6 +2,7 @@
 
 import pytest
 import torch
+from src.config import ConfigManager
 from src.transformer import Transformer, TransformerConfig
 
 
@@ -60,6 +61,23 @@ class TestTransformer:
         assert len(model.blocks) == small_config.n_layers
         assert model.output_projection.out_features == small_config.vocab_size
     
+    @pytest.mark.parametrize("width, heads", [(1, 1), (65, 5)])
+    def test_odd_width_forward(self, width, heads):
+        """An odd width divisible by the head count supports a traced pass."""
+        config = TransformerConfig(
+            vocab_size=10, d_model=width, n_heads=heads, n_layers=1,
+            d_ff=32, max_seq_len=3, dropout=0.0,
+        )
+        assert ConfigManager.validate(config)
+        model = Transformer(config).eval()
+        with torch.inference_mode():
+            logits, state = model(torch.tensor([[2, 7, 1]]), return_state=True)
+
+        assert logits.shape == (1, 3, 10)
+        assert torch.isfinite(logits).all()
+        assert state.embeddings.shape == (1, 3, width)
+        assert state.get_attention_weights(0).shape == (1, heads, 3, 3)
+
     def test_forward_shape(self, small_config):
         """Test output shape."""
         model = Transformer(small_config)

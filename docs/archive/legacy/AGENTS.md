@@ -1,14 +1,8 @@
-# AGENTS.md — `transformer/doc`
+# Preserving the former documentation tree
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+Follow the [archive guidance](../AGENTS.md). Preserve historical paths,
+claims and validation context in the original documents. Point readers to
+current replacements through the [navigation page](README.md).
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+Use [maintained documentation](../../README.md) for new instructions.
+Keep the [archived diagram](assets/README.md) and its provenance together.

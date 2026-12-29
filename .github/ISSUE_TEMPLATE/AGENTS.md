@@ -1,14 +1,8 @@
-# AGENTS.md — `transformer/.github/ISSUE_TEMPLATE`
+# Maintaining issue templates
 
-> Status: SKELETON (auto-generated 2026-08-30, fleet pass in progress).
-> Contents below must be verified and expanded by a lane agent before this
-> stub is considered accurate.
+Each [template](README.md) starts with YAML front matter for the issue
+chooser. Keep its name, description, title prefix and label aligned with
+the form. Preserve the Markdown prompts below the front matter.
 
-## Scope
-- Repository-wide policy for template projects is maintained in the template repository, not restated here.
-
-## Layout
-- (to be filled: list child folders/files and their roles)
-
-## Gotchas
-- (to be filled)
+When adding a form, link it from the template index. Keep reproduction
+requests small enough to run offline using the [quick start](../../docs/guides/quickstart.md).

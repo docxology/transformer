@@ -62,7 +62,8 @@ class PositionalEncoding(nn.Module):
         
         pe = torch.zeros(max_seq_len, d_model)
         pe[:, 0::2] = torch.sin(position * div_term)
-        pe[:, 1::2] = torch.cos(position * div_term)
+        # For odd widths the final sine channel has no cosine partner.
+        pe[:, 1::2] = torch.cos(position * div_term[:d_model // 2])
         
         # Register as buffer (not a parameter, but part of model state)
         self.register_buffer('pe', pe)
