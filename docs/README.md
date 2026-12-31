@@ -17,3 +17,10 @@
 - [Technical manuscript](manuscript/README.md) contains the canonical source,
   results, and pinned build instructions.
 - [Archive](archive/README.md) indexes earlier guides and validation records.
+
+## Repository metadata
+
+The [Sidecar manifest](../.docxology/manifest.toml) identifies this repository
+as `transformer`. The [lock file](../.docxology/.sidecar-lock.toml) records
+plain mode with no recipients or sealed files. Model configuration and
+weights are independent of these files.
