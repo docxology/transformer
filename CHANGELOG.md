@@ -6,6 +6,10 @@ All notable changes to `transformer` are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- Document the public Sidecar manifest and empty lock for `transformer`.
+
 ### Fixed
 
 - Support odd hidden widths in sinusoidal positional encoding and keep
